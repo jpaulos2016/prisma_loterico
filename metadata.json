@@ -1,0 +1,6 @@
+{
+  "name": "Prisma Lotérico — Análise Estatística com IA",
+  "description": "Sistema web modular de análise estatística lotérica (Lotofácil, Dia de Sorte, Quina, Dupla Sena e +Milionária) com quadrantes Q1–Q4, ciclo de dezenas, validação anti-repetição, parecer técnico por IA, exportação em PDF e pacote Docker para Debian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
